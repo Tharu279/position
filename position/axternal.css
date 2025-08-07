@@ -1,0 +1,123 @@
+header{
+  display: flex;
+  justify-content: right; /* space between left, center, right */
+  align-items: center; /* vertically center */
+  padding: 10px 20px;
+  margin-bottom: 10px;
+  font-size: 30px;
+}
+.menu{
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px;
+
+}
+
+.first{
+  position: relative;
+  margin-left: 100px;
+  width: 1600;
+}
+span{
+  color: whitesmoke;
+  background-color: black;
+
+}
+
+h1{ 
+  position: absolute;
+  top: 350px;
+  left: 600px;
+  color: white;
+  font-weight: bold;
+
+}
+#container{
+  margin-left: 100px;
+  width: 1600px;
+  margin-top: 50px;
+
+
+}
+.child-1{
+   display: inline-block;
+    width: 350px;
+    margin-left: 20px;
+    margin-bottom:20px;
+   position: relative;
+}
+.child-2{
+  
+   display: flex;
+   display: inline-block;
+    width: 350px;
+    margin-left: 20px;
+    margin-bottom:20px;
+    position: relative;
+}
+.child-3{
+   display: inline-block;
+    width: 350px;
+    margin-left: 20px;
+    margin-bottom:20px;
+    position: relative;
+}
+h4{
+  position: absolute;
+  background-color: black;
+  color: white;
+  margin: 0px;
+  padding: 10px;
+  top: 0px;
+  position: absolute;
+}
+.child-4{
+   display: inline-block;
+    width: 350px;
+    margin-left: 20px;
+    margin-bottom:20px;
+    position: relative;
+    
+}
+
+
+.child-5{
+   display: inline-block;
+    width: 350px;
+    margin-left: 20px;
+    margin-bottom:20px;
+    position: relative;
+}
+.child-6{
+   display: inline-block;
+    width: 350px;
+    margin-left: 20px;
+    margin-bottom:20px;
+    position: relative;
+}
+.child-7{
+   display: inline-block;
+    width: 350px;
+    margin-left: 20px;
+    margin-bottom:20px;
+    position: relative;
+}
+.child-8{
+   display: inline-block;
+    width: 350px;
+    margin-left: 20px;
+    margin-bottom:20px;
+    position: relative;
+}
+h3{
+  position: absolute;
+  background-color: black;
+  color: white;
+  padding: 10px;
+  margin: 0px;
+  top: 0px;
+
+}
+img{
+  width: 100%;
+}
